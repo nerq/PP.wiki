@@ -1,4 +1,1 @@
-Welcome to the PP wiki!
-
-
-Nick er en abe!
+This is a wiki page - it contains stuff and other stuff!
